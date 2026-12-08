@@ -1,0 +1,29 @@
+aid: x9si-com
+name: X9
+description: 'X9 is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/x9si-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-07'
+modified: '2026-12-07'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://x9si.com
+- type: Documentation
+  url: https://x9si.com/llms.txt
+x-submission-notes: 'GPU marketplace for AI agents: estimate GPU memory, search offers, quote, rent a
+  GPU or submit a job, spending limits per agent key. REST https://prod-api.x9si.com, MCP https://prod-mcp.x9si.com/mcp;
+  OpenAPI 3.1 https://x9si.com/openapi.json; llms.txt. Renter signup open in pilot.'
+x-submission-probe: 12-07 root 200, invented 404; openapi 200
